@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillForge - AI Powered Career & Learning Platform</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loader">
+        <div class="loader-content">
+            <h1>SkillForge</h1>
+            <p>Loading Your Future...</p>
+        </div>
+    </div>
+
+    <!-- Notification Panel -->
+    <div class="notification-panel" id="notificationPanel">
+        <h3>Notifications</h3>
+        <ul>
+            <li>New Internship Available</li>
+            <li>Roadmap Updated</li>
+            <li>Profile Completion 90%</li>
+        </ul>
+    </div>
+
+    <!-- Header -->
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+                SkillForge
+            </div>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#careers">Careers</a></li>
+                <li><a href="#roadmap">Roadmap</a></li>
+                <li><a href="#internships">Internships</a></li>
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#profile">Profile</a></li>
+                <li><a href="#support">Support</a></li>
+            </ul>
+
+            <div class="nav-actions">
+
+                <button id="themeToggle" class="theme-btn">
+                    🌙
+                </button>
+
+                <button id="notifyBtn" class="notify-btn">
+                    🔔
+                </button>
+
+                <button class="menu-btn" id="menuBtn">
+                    ☰
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <!-- HERO SECTION -->
+
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <h1>
+                Build Your Future with AI Powered Learning
+            </h1>
+
+            <p>
+                Discover careers, learn in-demand skills,
+                track progress and land internships through
+                one intelligent platform.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#careers" class="btn primary-btn">
+                    Explore Careers
+                </a>
+
+                <a href="#roadmap" class="btn secondary-btn">
+                    Start Learning
+                </a>
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+
+            <div class="glass-card hero-card">
+
+                <h2>Career Success Rate</h2>
+
+                <h1>94%</h1>
+
+                <p>
+                    Students achieved their goals using SkillForge.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- STATS SECTION -->
+
+    <section class="stats">
+
+        <div class="stat-card glass-card">
+            <h2>50K+</h2>
+            <p>Students</p>
+        </div>
+
+        <div class="stat-card glass-card">
+            <h2>500+</h2>
+            <p>Career Paths</p>
+        </div>
+
+        <div class="stat-card glass-card">
+            <h2>1200+</h2>
+            <p>Internships</p>
+        </div>
+
+        <div class="stat-card glass-card">
+            <h2>98%</h2>
+            <p>Satisfaction</p>
+        </div>
+
+    </section>
+
+    <!-- FEATURED CAREERS -->
+
+    <section class="featured-section">
+
+        <div class="section-title">
+            <h2>Featured Career Paths</h2>
+            <p>
+                Explore the most in-demand careers.
+            </p>
+        </div>
+
+        <div class="career-grid">
+
+            <div class="career-card glass-card">
+
+                <h3>Software Engineer</h3>
+
+                <p>
+                    Build scalable applications and products.
+                </p>
+
+                <span>Average Salary</span>
+
+                <h4>₹8L - ₹25L</h4>
+
+            </div>
+
+            <div class="career-card glass-card">
+
+                <h3>Data Scientist</h3>
+
+                <p>
+                    Analyze data and build AI models.
+                </p>
+
+                <span>Average Salary</span>
+
+                <h4>₹10L - ₹30L</h4>
+
+            </div>
+
+            <div class="career-card glass-card">
+
+                <h3>UI/UX Designer</h3>
+
+                <p>
+                    Create user-friendly digital experiences.
+                </p>
+
+                <span>Average Salary</span>
+
+                <h4>₹6L - ₹18L</h4>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- TESTIMONIALS -->
+
+    <section class="testimonials">
+
+        <div class="section-title">
+            <h2>Success Stories</h2>
+        </div>
+
+        <div class="testimonial-grid">
+
+            <div class="testimonial-card glass-card">
+
+                <p>
+                    "SkillForge helped me get my first internship
+                    within 2 months."
+                </p>
+
+                <h4>Rahul Sharma</h4>
+
+            </div>
+
+            <div class="testimonial-card glass-card">
+
+                <p>
+                    "The roadmap made learning web development easy."
+                </p>
+
+                <h4>Ananya Patel</h4>
+
+            </div>
+
+            <div class="testimonial-card glass-card">
+
+                <p>
+                    "Best platform for career exploration."
+                </p>
+
+                <h4>Arjun Kumar</h4>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CAREER EXPLORER PAGE -->
+
+    <section id="careers" class="career-explorer">
+        <div class="career-grid" id="careerContainer"></div>
+<!--
+        <div class="section-title">
+            <h2>Career Explorer</h2>
+            <p>
+                Search and discover career opportunities.
+            </p>
+        </div>
+
+        <div class="career-search">
+
+            <input type="text" placeholder="Search careers..." id="careerSearch">
+
+            <select>
+
+                <option>All Categories</option>
+                <option>Technology</option>
+                <option>Design</option>
+                <option>Business</option>
+
+            </select>
+
+        </div>
+
+        <div class="career-grid">
+
+            <div class="career-card glass-card">
+
+                <h3>Software Engineer</h3>
+
+                <p><strong>Salary:</strong> ₹8L - ₹25L</p>
+
+                <p>
+                    Skills:
+                    HTML, CSS, JavaScript, React, Node.js
+                </p>
+
+                <button class="card-btn">
+                    View Roadmap
+                </button>
+
+            </div>
+
+            <div class="career-card glass-card">
+
+                <h3>Data Scientist</h3>
+
+                <p><strong>Salary:</strong> ₹10L - ₹30L</p>
+
+                <p>
+                    Skills:
+                    Python, SQL, Machine Learning
+                </p>
+
+                <button class="card-btn">
+                    View Roadmap
+                </button>
+
+            </div>
+
+            <div class="career-card glass-card">
+
+                <h3>Cybersecurity Analyst</h3>
+
+                <p><strong>Salary:</strong> ₹8L - ₹22L</p>
+
+                <p>
+                    Skills:
+                    Networking, Security, Linux
+                </p>
+
+                <button class="card-btn">
+                    View Roadmap
+                </button>
+
+            </div>
+
+            <div class="career-card glass-card">
+
+                <h3>UI/UX Designer</h3>
+
+                <p><strong>Salary:</strong> ₹6L - ₹18L</p>
+
+                <p>
+                    Skills:
+                    Figma, Prototyping, User Research
+                </p>
+
+                <button class="card-btn">
+                    View Roadmap
+                </button>
+
+            </div>
+
+        </div>
+    -->
+
+    </section>
+    <!-- LEARNING ROADMAP SECTION -->
+    
+    <section id="roadmap" class="roadmap-section">
+    
+        <div class="section-title">
+            <h2>Learning Roadmap</h2>
+            <p>Follow a structured learning journey.</p>
+        </div>
+    
+        <div class="roadmap-container">
+    
+            <div class="roadmap-step glass-card completed">
+                <span>✓</span>
+                <h3>HTML & CSS</h3>
+                <p>Learn website structure and styling.</p>
+            </div>
+    
+            <div class="roadmap-step glass-card completed">
+                <span>✓</span>
+                <h3>JavaScript</h3>
+                <p>Add interactivity and dynamic features.</p>
+            </div>
+    
+            <div class="roadmap-step glass-card active">
+                <span>➜</span>
+                <h3>React.js</h3>
+                <p>Build modern component-based interfaces.</p>
+            </div>
+    
+            <div class="roadmap-step glass-card">
+                <span>4</span>
+                <h3>Backend Development</h3>
+                <p>Learn Node.js, APIs and databases.</p>
+            </div>
+    
+            <div class="roadmap-step glass-card">
+                <span>5</span>
+                <h3>Projects & Portfolio</h3>
+                <p>Create real-world applications.</p>
+            </div>
+    
+        </div>
+    
+        <div class="progress-area">
+    
+            <h3>Your Progress</h3>
+    
+            <div class="progress-ring">
+                <div class="progress-value">75%</div>
+            </div>
+    
+        </div>
+    
+        <div class="course-recommendations">
+    
+            <h3>Recommended Courses</h3>
+    
+            <div class="course-grid">
+    
+                <div class="glass-card">
+                    <h4>Frontend Development</h4>
+                    <p>HTML, CSS, JavaScript, React</p>
+                </div>
+    
+                <div class="glass-card">
+                    <h4>Full Stack Development</h4>
+                    <p>MERN Stack Roadmap</p>
+                </div>
+    
+                <div class="glass-card">
+                    <h4>UI/UX Design</h4>
+                    <p>Design Thinking & Figma</p>
+                </div>
+    
+            </div>
+    
+        </div>
+    
+    </section>
+    
+    <!-- INTERNSHIP HUB -->
+    
+    <section id="internships" class="internship-section">
+        <div class="internship-grid" id="internshipContainer"></div>
+    
+     <!--   <div class="section-title">
+            <h2>Internship Hub</h2>
+            <p>Find internships and start your career.</p>
+        </div>
+    
+        <div class="internship-search">
+    
+            <input type="text" placeholder="Search internships...">
+    
+            <button class="btn primary-btn">
+                Search
+            </button>
+    
+        </div>
+    
+        <div class="internship-grid">
+    
+            <div class="internship-card glass-card">
+    
+                <h3>Frontend Developer Intern</h3>
+    
+                <p><strong>Company:</strong> Google</p>
+    
+                <p><strong>Location:</strong> Remote</p>
+    
+                <p>
+                    Work on responsive web interfaces.
+                </p>
+    
+                <button class="card-btn">
+                    Apply Now
+                </button>
+    
+            </div>
+    
+            <div class="internship-card glass-card">
+    
+                <h3>Data Analyst Intern</h3>
+    
+                <p><strong>Company:</strong> Microsoft</p>
+    
+                <p><strong>Location:</strong> Hyderabad</p>
+    
+                <p>
+                    Analyze business and customer data.
+                </p>
+    
+                <button class="card-btn">
+                    Apply Now
+                </button>
+    
+            </div>
+    
+            <div class="internship-card glass-card">
+    
+                <h3>UI/UX Design Intern</h3>
+    
+                <p><strong>Company:</strong> Adobe</p>
+    
+                <p><strong>Location:</strong> Bengaluru</p>
+    
+                <p>
+                    Design engaging digital experiences.
+                </p>
+    
+                <button class="card-btn">
+                    Apply Now
+                </button>
+    
+            </div>
+    
+            <div class="internship-card glass-card">
+    
+                <h3>Cybersecurity Intern</h3>
+    
+                <p><strong>Company:</strong> IBM</p>
+    
+                <p><strong>Location:</strong> Remote</p>
+    
+                <p>
+                    Monitor and secure IT systems.
+                </p>
+    
+                <button class="card-btn">
+                    Apply Now
+                </button>
+    
+            </div>
+    
+        </div>
+    -->
+    
+    </section>
+    
+    <!-- DASHBOARD -->
+    
+    <section id="dashboard" class="dashboard-section">
+    
+        <div class="section-title">
+            <h2>Student Dashboard</h2>
+            <p>Track your learning and career progress.</p>
+        </div>
+    
+        <div class="dashboard-grid">
+    
+            <div class="dashboard-card glass-card">
+    
+                <h3>Learning Progress</h3>
+    
+                <h1 id="progress"></h1>
+    
+                <p>Roadmap Completion</p>
+    
+            </div>
+    
+            <div class="dashboard-card glass-card">
+    
+                <h3>Applications</h3>
+    
+                <h1 id></h1>
+    
+                <p>Internships Applied</p>
+    
+            </div>
+    
+            <div class="dashboard-card glass-card">
+    
+                <h3>Skills Completed</h3>
+    
+                <h1 id="skills"></h1>
+    
+                <p>Certified Skills</p>
+    
+            </div>
+    
+            <div class="dashboard-card glass-card">
+    
+                <h3>Career Matches</h3>
+    
+                <h1 id="matches"></h1>
+    
+                <p>Suggested Opportunities</p>
+    
+            </div>
+    
+        </div>
+    
+        <div class="activity-feed glass-card">
+    
+            <h3>Recent Activity</h3>
+    
+            <ul>
+    
+                <li>
+                    Completed JavaScript Roadmap
+                </li>
+    
+                <li>
+                    Applied for Frontend Internship
+                </li>
+    
+                <li>
+                    Earned HTML & CSS Certificate
+                </li>
+    
+                <li>
+                    Updated Profile Skills
+                </li>
+    
+                <li>
+                    Saved Data Scientist Career Path
+                </li>
+    
+            </ul>
+    
+        </div>
+    
+    </section>
+    <!-- PROFILE SECTION -->
+    
+    <section id="profile" class="profile-section">
+    
+        <div class="section-title">
+            <h2>My Profile</h2>
+            <p>Manage your account and achievements.</p>
+        </div>
+    
+        <div class="profile-container">
+    
+            <div class="profile-card glass-card">
+    
+                <img src="https://via.placeholder.com/150" alt="Profile Picture" class="profile-img">
+    
+                <h3 id="profileName"></h3>
+    
+                <p>Frontend Developer</p>
+    
+                <button class="card-btn">
+                    Edit Profile
+                </button>
+    
+            </div>
+    
+            <div class="profile-details glass-card">
+    
+                <h3>Personal Details</h3>
+    
+                <p>
+                <strong>Email:</strong>
+                <span id="profileEmail"></span>
+                </p>
+    
+                <p><strong>Phone:</strong> +91 9876543210</p>
+    
+                <p><strong>Location:</strong> Hyderabad, India</p>
+    
+                <p><strong>Education:</strong> B.Tech Computer Science</p>
+    
+            </div>
+    
+        </div>
+    
+        <div class="skills-section">
+    
+            <h3>Skills</h3>
+    
+            <div class="skills-grid" id="profileSkills"></div>
+
+    
+        </div>
+    
+        <div class="certificates-section">
+    
+            <h3>Certificates</h3>
+    
+            <div class="certificate-grid">
+    
+                <div class="glass-card">
+                    HTML & CSS Certification
+                </div>
+    
+                <div class="glass-card">
+                    JavaScript Certification
+                </div>
+    
+                <div class="glass-card">
+                    Responsive Web Design
+                </div>
+    
+                <div class="glass-card">
+                    React Fundamentals
+                </div>
+    
+            </div>
+    
+        </div>
+    
+    </section>
+    
+    <!-- CONTACT & SUPPORT -->
+    
+    <section id="support" class="support-section">
+    
+        <div class="section-title">
+            <h2>Contact & Support</h2>
+            <p>Need help? Contact our support team.</p>
+        </div>
+    
+        <div class="support-container">
+    
+            <!-- Contact Form -->
+    
+            <div class="contact-form glass-card">
+    
+                <h3>Contact Us</h3>
+    
+                <form>
+    
+                    <input type="text" placeholder="Full Name" required>
+    
+                    <input type="email" placeholder="Email Address" required>
+    
+                    <input type="text" placeholder="Subject">
+    
+                    <textarea rows="6" placeholder="Your Message"></textarea>
+    
+                    <button type="submit" class="btn primary-btn">
+                        Send Message
+                    </button>
+    
+                </form>
+    
+            </div>
+    
+            <!-- Support Chat -->
+    
+            <div class="support-chat glass-card">
+    
+                <h3>Support Chat</h3>
+    
+                <div class="chat-window">
+    
+                    <div class="chat-message support">
+                        Hello! How can we help you?
+                    </div>
+    
+                    <div class="chat-message user">
+                        I need guidance for internships.
+                    </div>
+    
+                    <div class="chat-message support">
+                        Explore the Internship Hub and filter opportunities.
+                    </div>
+    
+                </div>
+    
+                <div class="chat-input">
+    
+                    <input type="text" placeholder="Type your message...">
+    
+                    <button class="card-btn">
+                        Send
+                    </button>
+    
+                </div>
+    
+            </div>
+    
+        </div>
+    
+        <!-- FAQ SECTION -->
+    
+        <div class="faq-section">
+    
+            <h3>Frequently Asked Questions</h3>
+    
+            <div class="faq-item glass-card">
+                <h4>How do I start learning?</h4>
+                <p>
+                    Visit the Learning Roadmap section and follow the steps.
+                </p>
+            </div>
+    
+            <div class="faq-item glass-card">
+                <h4>How do I apply for internships?</h4>
+                <p>
+                    Visit Internship Hub and click Apply Now.
+                </p>
+            </div>
+    
+            <div class="faq-item glass-card">
+                <h4>Is SkillForge free?</h4>
+                <p>
+                    Yes, the basic version is completely free.
+                </p>
+            </div>
+    
+        </div>
+    
+    </section>
+    
+    <!-- CALL TO ACTION -->
+    
+    <section class="cta-section">
+    
+        <div class="glass-card cta-card">
+    
+            <h2>
+                Ready to Build Your Dream Career?
+            </h2>
+    
+            <p>
+                Join thousands of students already learning and growing.
+            </p>
+    
+            <a href="#roadmap" class="btn primary-btn">
+                Get Started
+            </a>
+    
+        </div>
+    
+    </section>
+    
+    <!-- FOOTER -->
+    
+    <footer>
+    
+        <div class="footer-content">
+    
+            <div class="footer-brand">
+    
+                <h2>SkillForge</h2>
+    
+                <p>
+                    AI-Powered Career & Learning Platform
+                </p>
+    
+            </div>
+    
+            <div class="footer-links">
+    
+                <h3>Quick Links</h3>
+    
+                <a href="#home">Home</a>
+                <a href="#careers">Careers</a>
+                <a href="#roadmap">Roadmap</a>
+                <a href="#internships">Internships</a>
+    
+            </div>
+    
+            <div class="footer-social">
+    
+                <h3>Follow Us</h3>
+    
+                <a href="#">LinkedIn</a>
+                <a href="#">GitHub</a>
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+    
+            </div>
+    
+        </div>
+    
+        <div class="footer-bottom">
+    
+            <p>
+                © 2026 SkillForge. All Rights Reserved.
+            </p>
+    
+        </div>
+    
+    </footer>
+    
+    <script src="script.js"></script>
+    
+    </body>
+    
+    </html>
